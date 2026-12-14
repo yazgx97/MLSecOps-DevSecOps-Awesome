@@ -196,6 +196,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | --- | --- |
 | [AWS S3 bucket](https://aws.amazon.com/s3/) | A bucket is a container for objects stored in Amazon S3. |
 | [Nexus Repository](https://www.sonatype.com/products/sonatype-nexus-repository) | Sonatype Nexus Repository |
+| [Buddy Artifacts](https://buddy.works/docs/artifacts) | Private Docker, npm and Composer registry and versioned file buckets in Buddy.Works, with per-pipeline access permissions. |
 
 #### Stage 3
 
