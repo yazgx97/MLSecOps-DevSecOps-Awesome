@@ -132,6 +132,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [NB Defense](https://nbdefense.ai/) | Security tool for Jupyter notebooks, scanning for vulnerabilities and risks. |
 | Compliance check | PIC/DSS, ISO/IEC 27001, NIST 800-53B, ... |
 | [compliance-checker](https://github.com/ioos/compliance-checker) | Python tool to check your datasets against compliance standards |
+| [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis that scans AI agent and MCP server code for reliability and security misconfigurations, then applies the suggested fixes as targeted edits. |
 
 #### Stage 4
 
@@ -160,6 +161,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Vigil](https://github.com/deadbits/vigil-llm) | LLM prompt injection and security scanner. |
 | [Garak](https://github.com/leondz/garak) | LLM vulnerability scanner. |
 | [promptfoo](https://github.com/promptfoo/promptfoo) | LLM red teaming and evaluation framework with adversarial attacks. |
+| [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and generates a least-privilege network policy draft from that evidence. |
 
 #### Stage 8
 
