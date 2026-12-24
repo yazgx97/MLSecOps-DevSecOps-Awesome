@@ -133,6 +133,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | Compliance check | PIC/DSS, ISO/IEC 27001, NIST 800-53B, ... |
 | [compliance-checker](https://github.com/ioos/compliance-checker) | Python tool to check your datasets against compliance standards |
 | [Agent Reliability Analyzer](https://github.com/trustabl/agent-reliability-analyzer) | Deterministic static analysis that scans AI agent and MCP server code for reliability and security misconfigurations, then applies the suggested fixes as targeted edits. |
+| [Sophon MCP & PDF Redaction Audit](https://github.com/Sophon-LLC/sophon-mcp) | Zero-dependency MIT local MCP server (`audit_pdf_bytes_locally`), CLI (`sophon-pdf-audit`), GitHub Action, and `pre-commit` hook that audit PDFs offline for unstripped black-box redaction text, residual metadata, and incremental saves before RAG ingestion or release. |
 
 #### Stage 4
 
