@@ -164,6 +164,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [promptfoo](https://github.com/promptfoo/promptfoo) | LLM red teaming and evaluation framework with adversarial attacks. |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install scanner for AI agent skills (SKILL.md, bundled scripts, MCP configs): flags prompt injection, credential reads, remote-exec installs and persistence, with SARIF output and a GitHub Action. Rule-based, Apache-2.0. |
 | [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and generates a least-privilege network policy draft from that evidence. |
+| [AgentVault](https://github.com/ofraMesseJ/AgentVault) | Local-first MIT Python runtime containment layer for autonomous AI agents enforcing approval gates, spend limits, and sandboxed execution across 9 built-in tools. |
 
 #### Stage 8
 
