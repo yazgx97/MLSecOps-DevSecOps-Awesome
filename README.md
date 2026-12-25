@@ -129,6 +129,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Trivy](https://aquasecurity.github.io/trivy/) | Comprehensive vulnerability scanner for containers and other artifacts. |
 | [Horusec](https://horusec.io/) | Tool to perform static code analysis to identify security flaws. |
 | [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) | Tool that identifies project dependencies and checks for known vulnerabilities. |
+| [Dependency Radar](https://github.com/phil-on1407/dependency-radar) | Local-first dependency scanner that traces each vulnerable package copy back to the direct dependency. Supports npm, pnpm, Yarn, Go, Python, Rust, Ruby, PHP, JVM and .NET lockfiles. |
 | [NB Defense](https://nbdefense.ai/) | Security tool for Jupyter notebooks, scanning for vulnerabilities and risks. |
 | Compliance check | PIC/DSS, ISO/IEC 27001, NIST 800-53B, ... |
 | [compliance-checker](https://github.com/ioos/compliance-checker) | Python tool to check your datasets against compliance standards |
