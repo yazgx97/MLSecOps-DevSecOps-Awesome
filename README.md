@@ -244,6 +244,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Website Vulnerability Scanner](https://github.com/RanaKhan77/Website-Vulnerability-Scanner) | Open-source website vulnerability scanner: 200 deterministic modules (PHP/Laravel 12), Apache-2.0, one-command Docker install. |
 | [VibeLocked LeakCheck Scan](https://github.com/karlaCastro00/vibelocked-leakcheck-action) | Free MIT GitHub Action and web scanner for leaked keys in build output, plus a read only live URL check for exposed Supabase tables, .env, .git, and source map files. |
 | [VibeShield](https://shipbastion.com/) | Pre-launch web security scanner and MIT CLI ([vibeshield-cli](https://github.com/zColdWater/vibeshield-cli)) that inspects live JS bundles against 52 secret patterns, performs read-only Supabase PostgREST RLS & public storage bucket checks, audits 10 Mozilla Observatory security headers, and generates copy-paste SQL/CSP fixes. |
+| [Barrion](https://barrion.io/ai-pentesting) | Commercial agentic pentesting for web apps and APIs, on demand, on a schedule or started from CI/CD through its API. |
 
 #### Stage 7
 
