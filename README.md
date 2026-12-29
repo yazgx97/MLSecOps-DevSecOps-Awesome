@@ -212,6 +212,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Trivy](https://aquasecurity.github.io/trivy/) | Comprehensive vulnerability scanner for containers and other artifacts. |
 | [Horusec](https://horusec.io/) | Tool to perform static code analysis to identify security flaws. |
 | [OWASP Dependency-Check](https://owasp.org/www-project-dependency-check/) | Tool that identifies project dependencies and checks for known vulnerabilities. |
+| [OpenAPI Security MCP](https://github.com/R7lab/openapi-security-mcp) | Zero-dependency MIT MCP server for OpenAPI OWASP API Top-10 audits, HTTP security header checks, SARIF export, and latency profiling. |
 | [Dependency Radar](https://github.com/phil-on1407/dependency-radar) | Local-first dependency scanner that traces each vulnerable package copy back to the direct dependency. Supports npm, pnpm, Yarn, Go, Python, Rust, Ruby, PHP, JVM and .NET lockfiles. |
 | [Checkov](https://www.checkov.io/) | Checkov scans cloud infrastructure configurations to find misconfigurations. |
 | [TFlint](https://github.com/terraform-linters/tflint) | A Pluggable Terraform Linter. |
