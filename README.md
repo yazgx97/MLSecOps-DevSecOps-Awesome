@@ -165,6 +165,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Rook](https://github.com/LambdaTest/rook) | Proprietary CLI (paid, 7-day free trial) that scans agent settings, MCP definitions, hooks and skills, and runs adversarial tests against a live AI agent. |
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install scanner for AI agent skills (SKILL.md, bundled scripts, MCP configs): flags prompt injection, credential reads, remote-exec installs and persistence, with SARIF output and a GitHub Action. Rule-based, Apache-2.0. |
 | [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and generates a least-privilege network policy draft from that evidence. |
+| [JEV Perspective Video Safety Gate MCP](https://github.com/ldc861117/jev-perspective-video-safety-gate-mcp) | Drop-in MCP & edge API gateway safety gate (Envoy `ext_authz`, Kong, Cloudflare Workers, Terraform) replacing Google Perspective API (2026-12-31 sunset) with ROC/FPR threshold calibration, FinOps burst circuit breakers, and EU AI Act Art.12 / SOC2 SHA-256 hash-chain audit logs. |
 
 #### Stage 8
 
