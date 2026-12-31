@@ -194,6 +194,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Pre-Commit Hook Scans](https://pre-commit.com/) | A framework for managing and maintaining multi-language pre-commit hooks. |
 | [Trivy Vulnerability Scanner](https://marketplace.visualstudio.com/items?itemName=AquaSecurityOfficial.trivy-vulnerability-scanner) | Comprehensive vulnerability scanner for containers and other artifacts. |
 | [Trunk Check](https://marketplace.visualstudio.com/items?itemName=trunk.io) | Automated Code Quality for Teams: universal formatting, linting, static analysis, and security. |
+| [compose-check](https://github.com/motsell/compose-check) | Zero-dependency MIT Node.js (>=22) ESM CLI and GitHub Action running an offline migration-readiness checklist on normalized Docker Compose JSON (review cues for volumes, host paths, images, dependencies, and external resources; exits 1 only on important cues, not a validator or vulnerability scanner). |
 
 #### Stage 2
 
