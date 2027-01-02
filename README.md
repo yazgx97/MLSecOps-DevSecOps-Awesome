@@ -166,6 +166,7 @@ Article analysis for this DSO pipeline 👉 [DevSecOps: A journey to protect you
 | [Ironheights](https://github.com/Frank-Masciopinto/ironheights) | Local pre-install scanner for AI agent skills (SKILL.md, bundled scripts, MCP configs): flags prompt injection, credential reads, remote-exec installs and persistence, with SARIF output and a GitHub Action. Rule-based, Apache-2.0. |
 | [Trustabl Probe](https://github.com/trustabl/agent-network-access-probe) | Runs an agent tool in an isolated sandbox, observes the network destinations it actually reaches, and generates a least-privilege network policy draft from that evidence. |
 | [Treecreeper](https://github.com/treecreeper-dev/check) | Keeps a dated change history of public agent skills and MCP servers, with security reviews of changes, and reports when one you use has changed. The history and reviews are a hosted service; the client is MIT. |
+| [Procbox](https://github.com/vovanmix-oss/procbox) | Open-source (MIT), zero-Docker OS-native subprocess sandbox for AI agents enforcing macOS Seatbelt, Linux Landlock/seccomp, and Windows Job Object confinement with deterministic JSON audit output. |
 
 #### Stage 8
 
